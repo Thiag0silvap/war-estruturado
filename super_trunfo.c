@@ -264,6 +264,6 @@ int main() {
     }
 
     free(mapa); // Liberacao da memoria dinamica
-    printf("\nPrograma encerrado. Boa sorte no seu trabalho!\n");
+    printf("\nPrograma encerrado.\n");
     return 0;
 }
